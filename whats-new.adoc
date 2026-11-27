@@ -18,10 +18,12 @@ Scopri le novità sulla gestione dei sistemi E-Series nella NetApp Console.
 
 
 
+[[06-oct-2025]]
 == 06 ottobre 2025
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXP è ora NetApp Console
 
 NetApp Console, basata sulle fondamenta BlueXP migliorate e ristrutturate, offre una gestione centralizzata dello storage NetApp e NetApp Data Services in ambienti on-premise e cloud di livello aziendale, offrendo informazioni in tempo reale, flussi di lavoro più rapidi e un'amministrazione semplificata, il tutto in modo altamente sicuro e conforme.
@@ -30,20 +32,24 @@ Per i dettagli su cosa è cambiato, vedere illink:https://docs.netapp.com/us-en/
 
 
 
+[[12-may-2025]]
 == 12 maggio 2025
 
 
 
+[[bluexp-access-role-needed]]
 === Ruolo di accesso BlueXP richiesto
 
 Ora è necessario uno dei seguenti ruoli di accesso per visualizzare, individuare o gestire E-Series in BlueXP: Organization admin, Folder or project admin, Storage admin, o System health specialist. https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Scopri di più sui ruoli di accesso BlueXP ."^]
 
 
 
+[[18-september-2022]]
 == 18 settembre 2022
 
 
 
+[[support-for-e-series]]
 === Supporto per la serie E
 
 Ora puoi scoprire i tuoi sistemi E-Series direttamente da BlueXP.  La scoperta dei sistemi E-Series ti offre una visione completa dei dati nel tuo multicloud ibrido.
